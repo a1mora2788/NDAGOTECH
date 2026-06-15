@@ -154,5 +154,5 @@ docs/                   Documentation
 
 ## License
 
-Copyright © 2024-2026 NDAGOTECH. All rights reserved.
+Copyright © 2026 NDAGOTECH. All rights reserved.
 AGENTIC USB™ is a trademark of NDAGOTECH.
