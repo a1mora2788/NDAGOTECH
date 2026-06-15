@@ -1,0 +1,15 @@
+# NDAGOTECH Edge AI Runtime — Device Configuration
+# Generated for AGENTIC USB v1.0.1
+
+device_name    = "ndago-edge-node"
+models_dir     = "/opt/ndago/models"
+memory_dir     = "/opt/ndago/memory"
+key_path       = "/etc/ndago/device.key"
+
+# Optional: set to your NDAGOTECH platform URL to enable cloud sync
+# Leave commented for fully offline/standalone mode
+# platform_url = "https://platform.ndagotech.com"
+
+inference_threads = 4
+max_agents = 8
+log_level = "info"

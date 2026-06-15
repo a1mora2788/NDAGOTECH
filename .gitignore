@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+ndago-runtime/target/
+firmware/overlay/opt/ndago/models/
+firmware/overlay/opt/ndago/bin/
+*.gguf
+*.bin
+*.so
+*.so.*
+node_modules/
+ts-runtime/node_modules/
+ts-runtime/dist/
+.env
+state/
+ndago.log

@@ -1,0 +1,41 @@
+[Unit]
+Description=NDAGOTECH Edge AI Runtime (AGENTIC USB)
+Documentation=https://ndagotech.com/docs/runtime
+After=network.target local-fs.target
+Wants=network.target
+
+[Service]
+Type=simple
+User=ndago
+Group=ndago
+WorkingDirectory=/opt/ndago
+ExecStart=/usr/local/bin/ndago-runtime --bind 0.0.0.0:8420 --config /etc/ndago/config.toml
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=30s
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/ndago /etc/ndago /var/log/ndago
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictRealtime=yes
+MemoryDenyWriteExecute=no
+LockPersonality=yes
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ndago-runtime
+
+LimitNOFILE=65536
+LimitNPROC=512
+
+[Install]
+WantedBy=multi-user.target

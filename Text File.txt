@@ -1,0 +1,199 @@
+
+Terminal1
+python3 test_suite.py
+{
+	"response": "<|assistant|> Edge AI, short for Edge Artificial Intelligence, refers toAI algorithms and computations that are processed locally on the devices where data is collected, rather than being sent to a centralized data center or cloud. This approach is particularly relevant for defense for several reasons:\n\n1. Reduced latency: By processing data locally on the device, edge AI can significantly reduce the latency in decision-making, which is essential for real-time applications, such as autonomous vehicles, robotics, and surveillance systems.\n\n2. Enhanced privacy and security: Edge A",
+	"tokens_generated": 128,
+	"latency_ms": 23422,
+	"model": "phi-3-mini-4k-instruct",
+	"agent_id": "phi3-mini",
+	"srg_trace": {
+		"graph_id": "ndago-default-agent-v1",
+		"input_hash": "06d94125f4909ebe",
+		"strategy": "top_k",
+		"activated_nodes": [
+			"input_router",
+			"base_inference",
+			"memory_recall",
+			"synthesizer",
+			"context_augment",
+			"tool_executor",
+			"output_formatter"
+		],
+		"pruned_nodes": [],
+		"node_latencies": {
+			"input_router": 1,
+			"base_inference": 1,
+			"memory_recall": 0,
+			"synthesizer": 0,
+			"context_augment": 0,
+			"tool_executor": 0,
+			"output_formatter": 0
+		},
+		"total_latency_us": 73,
+		"reduction_pct": 0.0,
+		"timestamp": 1778801804.8207574
+	}
+}
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+Dload  Upload   Total   Spent    Left  Speed
+100   293  100   293    0     0   182k      0 --:--:-- --:--:-- --:--:--  286k
+{
+	"graph_id": "ndago-default-agent-v1",
+	"strategy": "top_k",
+	"total_nodes": 7,
+	"total_executions": 1,
+	"avg_param_reduction_pct": 0.0,
+	"avg_latency_us": 73,
+	"node_activations": {
+		"input_router": 1,
+		"memory_recall": 1,
+		"base_inference": 1,
+		"synthesizer": 1,
+		"tool_executor": 1,
+		"context_augment": 1,
+		"output_formatter": 1
+	}
+}
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+Dload  Upload   Total   Spent    Left  Speed
+100   462  100   462    0     0   415k      0 --:--:-- --:--:-- --:--:--  451k
+{
+	"graph_id": "ndago-default-agent-v1",
+	"input_hash": "06d94125f4909ebe",
+	"strategy": "top_k",
+	"activated_nodes": [
+		"input_router",
+		"base_inference",
+		"memory_recall",
+		"synthesizer",
+		"context_augment",
+		"tool_executor",
+		"output_formatter"
+	],
+	"pruned_nodes": [],
+	"node_latencies": {
+		"input_router": 1,
+		"base_inference": 1,
+		"memory_recall": 0,
+		"synthesizer": 0,
+		"context_augment": 0,
+		"tool_executor": 0,
+		"output_formatter": 0
+	},
+	"total_latency_us": 73,
+	"reduction_pct": 0.0,
+	"timestamp": 1778801804.8207574
+}
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+Dload  Upload   Total   Spent    Left  Speed
+100   220  100   220    0     0   142k      0 --:--:-- --:--:-- --:--:--  214k
+{
+	"hostname": "parrot",
+	"os": "Linux 6.19.6+parrot7-amd64",
+	"architecture": "x86_64",
+	"python": "3.13.5",
+	"cpu_count": 8,
+	"hardware_fp": "b547030d9a5c39b8...",
+	"ram_total_gb": 11.5,
+	"ram_available_gb": 2.7,
+	"system_uptime_seconds": 25638
+}
+
+── SparseRoutedGraph Engine ─────────────────────────────────
+
+── Memory Engine ────────────────────────────────────────────
+
+── Hardware Security ────────────────────────────────────────
+
+── Integration Tests ────────────────────────────────────────
+
+── System Health Checks ─────────────────────────────────────
+
+=================================================================
+NDAGOTECH System Test Suite — v1.1.0
+2026-05-14 16:37:08
+=================================================================
+
+✅ PASS  SRG: imports cleanly
+✅ PASS  SRG: builds default 7-node agent graph
+✅ PASS  SRG: executes without error
+✅ PASS  SRG: determinism — 10 identical runs produce identical paths
+✅ PASS  SRG: all 4 routing strategies execute
+✅ PASS  SRG: GREEDY activates fewer nodes than TOP_K on same prompt
+✅ PASS  SRG: execution trace serializes to valid dict
+✅ PASS  SRG: stats() returns accurate execution counts
+✅ PASS  SRG: complexity estimator scales between 0 and 1
+✅ PASS  Memory: imports cleanly
+✅ PASS  Memory: store and exact recall
+✅ PASS  Memory: WAL crash recovery restores full state
+✅ PASS  Memory: soft-delete (forget) removes key, preserves WAL audit trail
+✅ PASS  Memory: TTL expiry — key becomes None after TTL seconds
+✅ PASS  Memory: lexical search finds relevant stored facts
+✅ PASS  Memory: snapshot is written and recoverable
+✅ PASS  Memory: monotonic sequence numbers, no duplicates
+✅ PASS  Memory: encrypted snapshot — different master key cannot decrypt
+✅ PASS  Memory: stats() returns accurate counts
+✅ PASS  Security: imports cleanly
+✅ PASS  Security: fingerprint is 32 bytes / 64 hex chars
+✅ PASS  Security: fingerprint stable across multiple instantiations
+✅ PASS  Security: different key domains produce different 32-byte keys
+✅ PASS  Security: same domain always produces same key (deterministic)
+✅ PASS  Security: enrollment token has correct format and is hardware-bound
+✅ PASS  Security: enrollment token verifies correctly, rejects tampered token
+✅ PASS  Security: anti-clone guard reports unprovisioned correctly
+✅ PASS  Security: build_security_context() returns consistent fingerprint
+✅ PASS  Integration: memory uses hardware-derived encryption key
+✅ PASS  Integration: SRG engine + memory — store recall result from inference
+✅ PASS  Integration: end-to-end agent pipeline runs 50 inferences without error
+✅ PASS  Integration: WAL survives 100 rapid sequential writes
+✅ PASS  Health: Python version >= 3.11
+✅ PASS  Health: required packages importable
+✅ PASS  Health: /proc/cpuinfo readable (hardware fingerprint source)
+✅ PASS  Health: temp filesystem writable (WAL storage)
+✅ PASS  Health: fastapi importable (runtime server dependency)
+✅ PASS  Health: llama-cpp-python importable (inference engine)
+✅ PASS  Health: model file exists at configured path
+
+=================================================================
+ALL 39/39 TESTS PASSED ✅
+NDAGOTECH system is verified and defensible.
+=================================================================
+
+(venv) ┌─[tali@parrot]─[~/NDAGOTECH]
+└──╼ $
+
+
+
+
+
+
+Terminal2
+
+cryptography ✅
+INFO:     Started server process [10470]
+INFO:     Waiting for application startup.
+
+============================================================
+NDAGOTECH ndago-runtime v1.1.0
+Starting up — 2026-05-14 16:33:53
+============================================================
+[ndago-runtime] Loading model: /opt/ndago/models/phi-3-mini.gguf
+[ndago-runtime]   context_size=4096, gpu_layers=0, threads=8
+[ndago-runtime] ✅ Model loaded successfully
+[ndago-runtime] ✅ SparseRoutedGraph engine ready (strategy=top_k)
+[ndago-runtime] ✅ API listening on port 8420
+[ndago-runtime] ✅ Hardware fingerprint: b547030d9a5c39b8...
+============================================================
+
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8420 (Press CTRL+C to quit)
+/home/tali/NDAGOTECH/runtime.py:233: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+"timestamp":       datetime.utcnow().isoformat() + "Z",
+INFO:     127.0.0.1:40846 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33338 - "POST /api/infer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58518 - "GET /api/srg/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58528 - "GET /api/srg/last-trace HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58540 - "GET /api/system HTTP/1.1" 200 OK
+
+

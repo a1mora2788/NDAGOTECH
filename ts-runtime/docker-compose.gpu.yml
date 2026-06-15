@@ -1,0 +1,24 @@
+version: '3.9'
+services:
+  ndago-ts-gpu:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config:/app/config:ro
+      - ndago-state:/app/state
+    environment:
+      - PORT=8080
+      - NDAGOTECH_GPU=true
+      - NODE_ENV=production
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    network_mode: none
+    restart: unless-stopped
+volumes:
+  ndago-state:

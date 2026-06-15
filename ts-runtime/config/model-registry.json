@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "models": [
+    {"modelId":"local-llm-small","type":"llm","label":"Local LLM Small","version":"1.0.0","tier":["enterprise","standard"],"maxMemoryMb":512,"gpu":false,"deterministic":true,"spatialCoord":{"x":0.1,"y":0.2,"z":0.0}},
+    {"modelId":"local-llm-large","type":"llm","label":"Local LLM Large","version":"1.0.0","tier":["enterprise"],"maxMemoryMb":2048,"gpu":true,"deterministic":true,"spatialCoord":{"x":0.1,"y":0.8,"z":0.0}},
+    {"modelId":"local-embedding","type":"embedding","label":"Local Embedding Model","version":"1.0.0","tier":["enterprise","standard","free"],"maxMemoryMb":128,"gpu":false,"deterministic":true,"spatialCoord":{"x":0.5,"y":0.2,"z":0.0}},
+    {"modelId":"local-image","type":"image","label":"Local Image Model","version":"1.0.0","tier":["enterprise"],"maxMemoryMb":1024,"gpu":true,"deterministic":true,"spatialCoord":{"x":0.8,"y":0.2,"z":0.0}},
+    {"modelId":"local-audio","type":"audio","label":"Local Audio Model","version":"1.0.0","tier":["enterprise","standard"],"maxMemoryMb":256,"gpu":false,"deterministic":true,"spatialCoord":{"x":0.8,"y":0.6,"z":0.0}},
+    {"modelId":"local-code","type":"code","label":"Local Code Model","version":"1.0.0","tier":["enterprise","standard"],"maxMemoryMb":512,"gpu":false,"deterministic":true,"spatialCoord":{"x":0.5,"y":0.8,"z":0.0}},
+    {"modelId":"local-agent","type":"agent","label":"Local Agent Model","version":"1.0.0","tier":["enterprise"],"maxMemoryMb":768,"gpu":false,"deterministic":true,"spatialCoord":{"x":0.9,"y":0.9,"z":0.1}}
+  ]
+}
