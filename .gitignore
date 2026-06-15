@@ -15,3 +15,5 @@ ts-runtime/dist/
 .env
 state/
 ndago.log
+ssr-export-*.json
+Text File.txt
